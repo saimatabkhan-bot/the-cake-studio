@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Custom Cakes | The Cake Studio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        CREATE YOUR DREAM CAKE WITH THE CAKE STUDIO
+    </div>
+
+    <!-- Navbar -->
+    <header class="header">
+        <h1 class="logo">The Cake Studio</h1>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="birthday.html">Birthday Cakes</a>
+            <a href="wedding.html">Wedding Cakes</a>
+            <a href="custom.html" class="active">Custom Cakes</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Custom Banner -->
+    <section class="custom-banner">
+        <h2>Design Your Dream Cake</h2>
+        <p>Tell us your ideas, and we'll make your cake special!</p>
+    </section>
+
+    <!-- Custom Cake Form -->
+    <section class="custom-section">
+
+        <h2>Customize Your Cake 🎂</h2>
+        <p class="custom-description">
+            Fill in the details below to place your custom cake order.
+        </p>
+
+        <form id="customCakeForm">
+
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" id="customerName"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="customerPhone"
+                       placeholder="Enter your phone number"
+                       pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Upload Cake Design</label>
+                <input type="file" id="cakeImage" accept="image/*">
+                <small>You can select a cake design image for reference.</small>
+            </div>
+
+            <div class="form-group">
+                <label>Select Flavour</label>
+                <select id="cakeFlavour" required>
+                    <option value="">Choose Flavour</option>
+                    <option>Chocolate</option>
+                    <option>Vanilla</option>
+                    <option>Strawberry</option>
+                    <option>Black Forest</option>
+                    <option>Butterscotch</option>
+                    <option>Red Velvet</option>
+                    <option>Pineapple</option>
+                    <option>Oreo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Select Weight</label>
+                <select id="cakeWeight" required>
+                    <option value="">Choose Weight</option>
+                    <option>½ KG</option>
+                    <option>1 KG</option>
+                    <option>1.5 KG</option>
+                    <option>2 KG</option>
+                    <option>3 KG</option>
+                    <option>5 KG</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Cake Type</label>
+                <select id="cakeType" required>
+                    <option value="">Choose Cake Type</option>
+                    <option>Egg</option>
+                    <option>Eggless</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Delivery Date</label>
+                <input type="date" id="deliveryDate" required>
+            </div>
+
+            <div class="form-group">
+                <label>Special Message on Cake</label>
+                <input type="text" id="cakeMessage"
+                       placeholder="Example: Happy Birthday">
+            </div>
+
+            <div class="form-group">
+                <label>Additional Instructions</label>
+                <textarea id="cakeInstructions"
+                          placeholder="Describe your cake design or special requirements..."
+                          rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="custom-btn">
+                Order on WhatsApp
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 The Cake Studio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+    <script src="js/animations.js"></script>
+
+</body>
+</html>
